@@ -1,0 +1,82 @@
+{
+  "stronghold": {
+    "name": "要塞",
+    "description": "要塞，包含末地传送门房间，由石砖、苔石砖、裂石砖构成",
+    "locate_command": "locate structure minecraft:stronghold",
+    "portal_block": "end_portal_frame",
+    "key_blocks": ["end_portal_frame", "silverfish_spawner", "iron_bars", "stone_bricks", "mossy_stone_bricks"],
+    "search_strategy": "spiral_search",
+    "typical_y_range": [25, 40],
+    "room_radius": 48
+  },
+  "ancient_city": {
+    "name": "远古城市",
+    "description": "远古城市，位于深暗之域，包含强化深板岩和潜声方块",
+    "locate_command": "locate structure minecraft:ancient_city",
+    "key_blocks": ["reinforced_deepslate", "sculk_shrieker", "sculk_sensor", "sculk_catalyst"],
+    "search_strategy": "spiral_search",
+    "typical_y_range": [-51, -30],
+    "room_radius": 64
+  },
+  "village": {
+    "name": "村庄",
+    "description": "村庄，包含村民、房屋、农田和水井。1.21+ 中村庄按生物群系拆分，minecraft:village 已不存在，需逐个尝试变体",
+    "locate_command": "locate structure minecraft:village_plains",
+    "fallback_commands": [
+      "locate structure minecraft:village_desert",
+      "locate structure minecraft:village_savanna",
+      "locate structure minecraft:village_snowy",
+      "locate structure minecraft:village_taiga"
+    ],
+    "note": "如果 minecraft:village_plains 找不到，依次尝试其他生物群系变体",
+    "key_blocks": ["bell", "composter", "blast_furnace", "smoker"],
+    "search_strategy": null,
+    "typical_y_range": [60, 80],
+    "room_radius": null
+  },
+  "bastion_remnant": {
+    "name": "堡垒遗迹",
+    "description": "堡垒遗迹，下界猪灵堡垒，包含金块和宝箱",
+    "locate_command": "locate structure minecraft:bastion_remnant",
+    "key_blocks": ["gilded_blackstone", "gold_block", "polished_blackstone_bricks"],
+    "search_strategy": "spiral_search",
+    "typical_y_range": [30, 70],
+    "room_radius": 48
+  },
+  "nether_fortress": {
+    "name": "下界要塞",
+    "description": "下界要塞，由下界砖构成，包含烈焰人刷怪笼",
+    "locate_command": "locate structure minecraft:fortress",
+    "key_blocks": ["nether_bricks", "blaze_spawner", "nether_wart"],
+    "search_strategy": "spiral_search",
+    "typical_y_range": [50, 80],
+    "room_radius": 64
+  },
+  "end_city": {
+    "name": "末地城",
+    "description": "末地城，位于末地外岛，包含潜影贝和末地船",
+    "locate_command": "locate structure minecraft:end_city",
+    "key_blocks": ["purpur_block", "end_stone_bricks", "shulker_box"],
+    "search_strategy": "spiral_search",
+    "typical_y_range": [60, 100],
+    "room_radius": 64
+  },
+  "trial_chambers": {
+    "name": "试炼密室",
+    "description": "试炼密室，1.21 新增结构，包含试炼刷怪笼和宝库",
+    "locate_command": "locate structure minecraft:trial_chambers",
+    "key_blocks": ["trial_spawner", "vault", "tuff_bricks", "copper_bulb"],
+    "search_strategy": "spiral_search",
+    "typical_y_range": [-40, -10],
+    "room_radius": 48
+  },
+  "woodland_mansion": {
+    "name": "林地府邸",
+    "description": "林地府邸，黑森林中的大型建筑，包含唤魔者和卫道士",
+    "locate_command": "locate structure minecraft:mansion",
+    "key_blocks": ["dark_oak_planks", "cobblestone", "bookshelf"],
+    "search_strategy": null,
+    "typical_y_range": [60, 80],
+    "room_radius": null
+  }
+}

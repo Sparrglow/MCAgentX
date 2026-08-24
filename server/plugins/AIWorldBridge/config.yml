@@ -1,0 +1,29 @@
+﻿# AIWorldBridge Plugin Configuration
+# Phase 1: Communication Foundation
+# Phase 4: Event System
+
+bridge:
+  # HTTP server settings (Phase 1)
+  http:
+    host: 127.0.0.1   # 14.6.1 安全线：仅绑回环（构建期覆盖）
+    port: 8080
+    backlog: 10
+  
+  # Authentication settings (Phase 1)
+  auth:
+    enabled: true
+    # Token for authentication (auto-generated on first run if empty)
+    token: ""   # 构建期清空：插件首次运行自动生成,本地回环 trusted_ips 免鉴权
+    # Comma-separated list of IPs exempt from auth (for local development)
+    trusted_ips: 127.0.0.1,::1,0:0:0:0:0:0:0:1
+  
+  # WebSocket server for real-time event broadcasting (Phase 4)
+  websocket:
+    enabled: true
+    host: 127.0.0.1   # 14.6.1 安全线：仅绑回环（构建期覆盖）
+    port: 8081
+
+# Debug settings
+debug: false
+...
+...

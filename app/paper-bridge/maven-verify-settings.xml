@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 仅用于沙箱内编译：把本地仓库指向项目内目录，避免写系统盘被 sandbox 拦截。
+     不影响 Maven 默认配置；构建命令显式 -s 指定本文件。 -->
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0">
+  <localRepository>C:/Users/z3124/Desktop/PaperServer/Minecraft-Agent-Platform/.build-m2</localRepository>
+</settings>

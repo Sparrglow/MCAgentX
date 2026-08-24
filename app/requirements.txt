@@ -1,0 +1,12 @@
+# M6-14.1 唯一新增依赖（0.5 流程已审批）：pywebview 桌面窗口宿主
+pywebview>=4.0
+httpx>=0.24.0
+openai>=1.0.0
+websocket-client>=1.6.0
+fastapi>=0.100.0
+uvicorn>=0.23.0
+python-dotenv>=1.0.0
+chromadb>=0.4.22
+jieba>=0.42.1
+nbtlib>=1.0.0
+python-multipart>=0.0.6

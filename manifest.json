@@ -1,0 +1,18 @@
+﻿{
+    "version":  "3.0.0",
+    "layers":  {
+                   "runtime":  {
+                                   "version":  "py3.12.6+jre17.0.20.1",
+                                   "sha256":  "fcb54979b5f044bfa0f5fb6635f1ddd638ed237a3bc2effa0a8d93db7072e388"
+                               },
+                   "app":  {
+                               "version":  "3.0.0",
+                               "sha256":  "531ed86e2a7f62ce8f0379d2b1c9a4b4225dfe62c3e7f44eb217b1668d834c2f"
+                           },
+                   "server":  {
+                                  "version":  "paper-1.20.1",
+                                  "sha256":  "b1ee79036df7c0d398d9005e409b0a304b6f35e30a22cd2724d8ff685cad904d"
+                              }
+               },
+    "built_at":  "2026-08-25T03:42:00"
+}

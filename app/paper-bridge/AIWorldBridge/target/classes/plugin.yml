@@ -1,0 +1,7 @@
+name: AIWorldBridge
+version: 3.0.0
+main: com.agent.minecraft.BridgePlugin
+api-version: "1.20"
+description: Bridge plugin for Minecraft Agent Runtime Platform
+author: AgentPlatform
+load: POSTWORLD

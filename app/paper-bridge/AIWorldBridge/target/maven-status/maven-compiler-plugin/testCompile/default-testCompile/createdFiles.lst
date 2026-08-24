@@ -1,0 +1,6 @@
+com\agent\minecraft\model\TouchedObjectTest.class
+com\agent\minecraft\capability\EnumValidatorTest.class
+com\agent\minecraft\capability\StructuredEndpointFailurePathTest.class
+com\agent\minecraft\model\ActionResultTest.class
+com\agent\minecraft\capability\ValidationExceptionTest.class
+com\agent\minecraft\capability\EntityCapabilityTest.class

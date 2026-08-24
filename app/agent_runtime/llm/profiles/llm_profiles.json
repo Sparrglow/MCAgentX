@@ -1,0 +1,51 @@
+[
+  {
+    "name": "qwen3.5-flash",
+    "model": "qwen3.5-flash",
+    "base_url": "https://ws-wj04m7obs4peyv80.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "api_key": "",
+    "extra_body": {"thinking": {"type": "disabled"}}
+  },
+  {
+    "name": "qwen3.7-max-2026-05-17",
+    "model": "qwen3.7-max-2026-05-17",
+    "base_url": "https://ws-wj04m7obs4peyv80.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "api_key": "",
+    "extra_body": {"thinking": {"type": "disabled"}}
+  },
+  {
+    "name": "deepseek-v4-flash",
+    "model": "deepseek-v4-flash",
+    "base_url": "https://api.deepseek.com",
+    "api_key": "",
+    "extra_body": {"thinking": {"type": "disabled"}}
+  },
+  {
+    "name": "doubao-seed-2-0-lite-260428",
+    "model": "doubao-seed-2-0-lite-260428",
+    "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+    "api_key": "",
+    "extra_body": {"thinking": {"type": "disabled"}}
+  },
+  {
+    "name": "豆包采集-MCagent",
+    "model": "ep-20260812125603-snzfz",
+    "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+    "api_key": "",
+    "extra_body": {"thinking": {"type": "disabled"}}
+  },
+  {
+    "name": "豆包采集-MCagent1",
+    "model": "ep-20260813215633-w8xhc",
+    "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+    "api_key": "",
+    "extra_body": {"thinking": {"type": "disabled"}}
+  },
+  {
+    "name": "Qwen-Flash",
+    "model": "qwen-flash",
+    "base_url": "https://ws-or03ypbvtm7xdvxt.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "api_key": "",
+    "extra_body": {"thinking": {"type": "disabled"}}
+  }
+]

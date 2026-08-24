@@ -1,0 +1,6 @@
+# MCAgentX 应用分发包仓库
+# 运行数据持久化在用户侧 %LOCALAPPDATA%\MCAgentX，不进发布包
+data/
+*.log
+*.tmp
+*.pid

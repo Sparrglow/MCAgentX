@@ -1,0 +1,25 @@
+﻿# AIWorldBridge Plugin Configuration Template
+# 复制此文件为 config.yml:
+#   cp config.example.yml config.yml
+#
+# ⚠️ config.yml 已加入 .gitignore，不会被提交到 Git 仓库
+
+bridge:
+  http:
+    host: 127.0.0.1   # 14.6.1 安全线：仅绑回环（构建期覆盖）
+    port: 8080
+    backlog: 10
+
+  auth:
+    enabled: true
+    # Token 留空则首次启动自动生成
+    token:
+    # 信任的 IP 列表（本地开发免认证）
+    trusted_ips: 127.0.0.1,::1,0:0:0:0:0:0:0:1
+
+  websocket:
+    enabled: true
+    host: 127.0.0.1   # 14.6.1 安全线：仅绑回环（构建期覆盖）
+    port: 8081
+
+debug: false

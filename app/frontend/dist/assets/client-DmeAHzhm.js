@@ -1,0 +1,1 @@
+import{a as e,n as t,r as n,t as r}from"./base-CcpR0iJX.js";var i=`/api/instance`;function a(e){return e.startsWith(`/`)?`${i}${e}`:`${i}/${e}`}var o=e=>t(a(e)),s=(e,t=null)=>n(a(e),t),c=(t,n=null)=>e(a(t),n),l=e=>r(a(e));export{c as i,o as n,s as r,l as t};

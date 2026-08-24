@@ -1,0 +1,65 @@
+{
+  "categories": {
+    "portal_frame": {
+      "description": "传送门框架方块",
+      "blocks": ["end_portal_frame", "nether_portal", "end_portal", "end_gateway"]
+    },
+    "ore": {
+      "description": "矿石方块",
+      "blocks": ["diamond_ore", "deepslate_diamond_ore", "gold_ore", "deepslate_gold_ore",
+                 "iron_ore", "deepslate_iron_ore", "coal_ore", "deepslate_coal_ore",
+                 "copper_ore", "deepslate_copper_ore", "lapis_ore", "deepslate_lapis_ore",
+                 "redstone_ore", "deepslate_redstone_ore", "emerald_ore", "deepslate_emerald_ore",
+                 "ancient_debris", "nether_quartz_ore", "nether_gold_ore"]
+    },
+    "indestructible": {
+      "description": "不可破坏方块",
+      "blocks": ["bedrock", "barrier", "command_block", "chain_command_block",
+                 "repeating_command_block", "structure_block", "structure_void",
+                 "end_portal_frame", "end_portal", "end_gateway", "nether_portal",
+                 "reinforced_deepslate"]
+    },
+    "transparent": {
+      "description": "透明/非固体方块",
+      "blocks": ["air", "cave_air", "void_air", "water", "lava", "glass",
+                 "glass_pane", "tall_grass", "fern", "torch", "soul_torch",
+                 "redstone_torch", "ladder", "vine", "glow_lichen"]
+    },
+    "spawner": {
+      "description": "刷怪笼方块",
+      "blocks": ["spawner", "trial_spawner", "silverfish_spawner", "blaze_spawner"]
+    },
+    "chest": {
+      "description": "容器方块",
+      "blocks": ["chest", "trapped_chest", "ender_chest", "barrel", "shulker_box",
+                 "white_shulker_box", "furnace", "blast_furnace", "smoker",
+                 "dispenser", "dropper", "hopper", "vault"]
+    }
+  },
+  "block_properties": {
+    "end_portal_frame": {
+      "is_solid": true,
+      "is_liquid": false,
+      "emits_light": true,
+      "light_level": 1
+    },
+    "spawner": {
+      "is_solid": true,
+      "is_liquid": false,
+      "emits_light": false,
+      "light_level": 0
+    },
+    "bedrock": {
+      "is_solid": true,
+      "is_liquid": false,
+      "hardness": -1,
+      "note": "不可破坏"
+    },
+    "reinforced_deepslate": {
+      "is_solid": true,
+      "is_liquid": false,
+      "hardness": 55,
+      "note": "极高硬度，仅在远古城市出现"
+    }
+  }
+}
